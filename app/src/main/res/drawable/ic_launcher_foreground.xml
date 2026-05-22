@@ -1,0 +1,54 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Shadow path -->
+    <path
+        android:pathData="M 28,34 L 46,34 A 4,4 0 0,1 50,38 L 50,74 A 4,4 0 0,1 46,78 L 28,78 A 4,4 0 0,1 24,74 L 24,38 A 4,4 0 0,1 28,34"
+        android:fillColor="#1F000000" />
+    <path
+        android:pathData="M 62,34 L 80,34 A 4,4 0 0,1 84,38 L 84,74 A 4,4 0 0,1 80,78 L 62,78 A 4,4 0 0,1 58,74 L 58,38 A 4,4 0 0,1 62,34"
+        android:fillColor="#1F000000" />
+
+    <!-- Left Screen (Host Screen) -->
+    <path
+        android:pathData="M 28,32 L 46,32 A 4,4 0 0,1 50,36 L 50,72 A 4,4 0 0,1 46,76 L 28,76 A 4,4 0 0,1 24,72 L 24,36 A 4,4 0 0,1 28,32"
+        android:strokeColor="#10B981"
+        android:strokeWidth="2.5"
+        android:fillColor="#1E293B" />
+    
+    <!-- Screen Inner detail (representing lists on the host screen) -->
+    <path
+        android:pathData="M 29,42 H 45 M 29,48 H 41 M 29,54 H 45"
+        android:strokeColor="#475569"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round" />
+
+    <!-- Right Screen (Controller Screen displaying Remote session) -->
+    <path
+        android:pathData="M 62,32 L 80,32 A 4,4 0 0,1 84,36 L 84,72 A 4,4 0 0,1 80,76 L 62,76 A 4,4 0 0,1 58,72 L 58,36 A 4,4 0 0,1 62,32"
+        android:strokeColor="#3B82F6"
+        android:strokeWidth="2.5"
+        android:fillColor="#1E293B" />
+
+    <!-- Controller Inner Screen mirror -->
+    <path
+        android:pathData="M 67,42 H 75 M 67,48 H 71 M 67,54 L 75,58"
+        android:strokeColor="#3B82F6"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round" />
+
+    <!-- Connector arrow link representing interaction control -->
+    <path
+        android:pathData="M 46,54 L 56,54"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"
+        android:strokeLineCap="round" />
+        
+    <!-- Touch Cursor overlaying on Right screen -->
+    <path
+        android:pathData="M 72,58 L 78,68 L 74,70 L 70,65 L 67,68 Z"
+        android:fillColor="#10B981" />
+</vector>

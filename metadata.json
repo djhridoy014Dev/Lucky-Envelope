@@ -1,0 +1,6 @@
+{
+  "name": "Screen Control",
+  "description": "একটি ফোন থেকে অন্য ফোন রিমোটলি কন্ট্রোল এবং স্ক্রিন শেয়ার করার চমৎকার অ্যাপ্লিকেশন। Remotely control and share screen from one phone to another.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
